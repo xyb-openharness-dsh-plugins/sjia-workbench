@@ -1,0 +1,55 @@
+{
+  "disease": "Systemic Juvenile Idiopathic Arthritis (sJIA / MAS / Still Disease)",
+  "diseaseZh": "全身型幼年特发性关节炎（sJIA · 含巨噬细胞活化综合征 MAS 与 Still 病）",
+  "source": "ClinicalTrials.gov API v2",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T12:47:39.617Z",
+  "recordCount": 72,
+  "dbCount": 72,
+  "sourceStatusRows": 5,
+  "queries": [
+    {
+      "query": "Systemic Juvenile Idiopathic Arthritis",
+      "source_id": "ctgov-sjia",
+      "state": "ok",
+      "total_count": 94,
+      "fetched_count": 60
+    },
+    {
+      "query": "Macrophage Activation Syndrome",
+      "source_id": "ctgov-mas",
+      "state": "ok",
+      "total_count": 30,
+      "fetched_count": 30
+    },
+    {
+      "query": "Still Disease",
+      "source_id": "ctgov-stills",
+      "state": "ok",
+      "total_count": 142,
+      "fetched_count": 50
+    },
+    {
+      "query": "Adult-Onset Still Disease",
+      "source_id": "ctgov-aosd",
+      "state": "ok",
+      "total_count": 27,
+      "fetched_count": 27
+    },
+    {
+      "query": "Systemic Juvenile Idiopathic Arthritis Lung Disease",
+      "source_id": "ctgov-sjia-ld",
+      "state": "ok",
+      "total_count": 11,
+      "fetched_count": 11
+    }
+  ],
+  "files": {
+    "trials.jsonl": {
+      "sha256": "935074e63f33bb7836b46af1df965db5d0747913f584f8ef8cb3e64359a29193"
+    },
+    "trials.sqlite": {
+      "sha256": "a5ce4e764012985a95b1c29b008e45185955cda50382d6c6212913276f6bd2ab"
+    }
+  }
+}

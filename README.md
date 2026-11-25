@@ -4,6 +4,20 @@
 
 这是接入骨架，尚未实现真实业务。初始化后先将 [项目设计提示词](docs/DESIGN-PROMPT.md) 交给当前Agent；它应展示实际路径并以已有用户/场景/流程素材对齐设计者、研究与取舍原则。癌种项目另有 [完整专用提示词](prompts/NEW-CANCER-WORKBENCH.md)。需求见 [BRIEF](docs/BRIEF.md)，规格见 [SPEC](docs/SPEC.md)，任务见 [TASKS](docs/TASKS.md)；先读 [AGENTS](AGENTS.md)。CLI输出交接与首问，实际对话由Agent接续。
 
+## 疾病概要
+
+### 1. 定义
+全身型幼年特发性关节炎（Systemic Juvenile Idiopathic Arthritis, sJIA · 罕见病 #74 / 国家目录 #436）是儿童期起病的多基因自身炎症性疾病，由固有免疫过度活化及 IL-1、IL-6、IL-18 等促炎细胞因子失控驱动；典型表现为每日弛张高热（≥39 °C）、一过性鲑鱼红皮疹、关节炎与浆膜炎，约 10% 显性并发巨噬细胞活化综合征（MAS）。
+
+### 2. 医学资料规范和指南情况
+本台依据 ACR 2021 sJIA & MAS 指南、PRINTO/EULAR/ACR 2016 Ravelli MAS 分类标准、2024 EULAR/PReS Still 病共识及 sJIA-LD 多中心研究整理客观字段结构，明确标注来源与原件状态，不作诊断或个体推荐。
+
+### 3. 目前治疗全景概要
+按临床路径涵盖全身糖皮质激素桥接与阶梯减停、IL-1/IL-6 生物制剂（阿那白滞素、卡那单抗、托珠单抗）、甲氨蝶呤与小分子靶向治疗、MAS 大剂量激素冲击/环孢素/抗 IFN-γ 抢救、sJIA-LD 肺病筛查及康复随访支持；以上是文献与指南里列出的手段类别，不代表任何一项适合你，选哪一个需要问你的医生。
+
+### 4. 发展趋势
+围绕 Still 病连续谱早期机会窗、抗 IFN-γ（Emapalumab）与 IL-1β/IL-18 双靶点（MAS825）及 sJIA-LD 自然史登记持续演进；本台 ClinicalTrials.gov 离线快照共收录 72 条真实研究（硬性排除健康受试者与预防性疫苗），所有条目登记状态一律标为「未核实」。
+
 ## 开发顺序
 
 先共创SPEC和候选数据关系，再交付HTML交互工作台；由用户确认对应版本/模块后，复核SCHEMA/API并实现生产功能。确认记录见docs/PROTOTYPE-REVIEW.md；模型不依赖前端Tab/流程。模板骨架不是业务已确认。
