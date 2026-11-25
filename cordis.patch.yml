@@ -1,0 +1,5 @@
+- insert:
+    - id: sjia-main
+      name: "@xyb-community/sjia-workbench"
+      config:
+        root: !!js dshHomePath('sjia')
